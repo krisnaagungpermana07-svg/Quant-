@@ -1,0 +1,3101 @@
+{
+  "lomba:kompas100": {
+    "aktif": [
+      {
+        "kode": "LSIP",
+        "id": "idx:LSIP",
+        "nama": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
+        "tanggalKeputusan": "2026-11-26",
+        "dikunci": 1795698012638,
+        "setup": "pullback",
+        "skor": 84,
+        "harga": 1585,
+        "areaBeli": [
+          1550,
+          1585
+        ],
+        "sl": 1440,
+        "tp1ScaleOut": 1650,
+        "hargaBe": 1595,
+        "tp1": 1790,
+        "tp2": 1800,
+        "potensiPct": 12.933753943217665,
+        "rr": 1.4137931034482758,
+        "atrPct": 3.4541642304800564,
+        "risikoPct": 9.14826498422713,
+        "ditundaPasar": false,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.8,
+          "jmlFilter": 4,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1550,
+            1585
+          ],
+          "sl": 1440,
+          "tp1": 1790,
+          "tp2": 1800,
+          "jarakTrailing": 164,
+          "hariCek": "2026-12-10",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp1.550–Rp1.585. Batal bila pembukaan loncat >3% di atas Rp1.585 atau dibuka ≤ SL Rp1.440.",
+            "Stop loss awal: Rp1.440 (-9.1%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp164) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±10 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp1.790 (+12.9%) / Rp1.800 (+13.6%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Pullback dalam uptrend",
+            "ket": "Tren naik, harga turun ke support/MA dengan RSI netral"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 8,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP Kontinu + ≥84% Puncak 52W + Volatilitas Terkendali"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ]
+      },
+      {
+        "kode": "PTBA",
+        "id": "idx:PTBA",
+        "nama": "PT Bukit Asam (Persero) Tbk",
+        "tanggalKeputusan": "2026-12-04",
+        "dikunci": 1796393968436,
+        "setup": "pullback",
+        "skor": 64,
+        "harga": 3160,
+        "areaBeli": [
+          3090,
+          3160
+        ],
+        "sl": 2860,
+        "tp1ScaleOut": 3280,
+        "hargaBe": 3180,
+        "tp1": 3310,
+        "tp2": 3580,
+        "potensiPct": 4.746835443037975,
+        "rr": 0.5,
+        "atrPct": 3.3679230504903233,
+        "risikoPct": 9.49367088607595,
+        "ditundaPasar": false,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.55,
+          "jmlFilter": 4,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            3090,
+            3160
+          ],
+          "sl": 2860,
+          "tp1": 3310,
+          "tp2": 3580,
+          "jarakTrailing": 319,
+          "hariCek": "2026-12-18",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp3.090–Rp3.160. Batal bila pembukaan loncat >3% di atas Rp3.160 atau dibuka ≤ SL Rp2.860.",
+            "Stop loss awal: Rp2.860 (-9.5%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp319) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±18 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp3.310 (+4.7%) / Rp3.580 (+13.3%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Pullback dalam uptrend",
+            "ket": "Tren naik, harga turun ke support/MA dengan RSI netral"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 8,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP Kontinu + ≥84% Puncak 52W + Volatilitas Terkendali"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ]
+      }
+    ],
+    "riwayat": [
+      {
+        "kode": "INDF",
+        "id": "idx:INDF",
+        "nama": "PT Indofood Sukses Makmur Tbk",
+        "tanggalKeputusan": "2026-11-18",
+        "dikunci": 1794994561870,
+        "setup": "breakout",
+        "skor": 74,
+        "harga": 7150,
+        "areaBeli": [
+          7025,
+          7150
+        ],
+        "sl": 6900,
+        "tp1ScaleOut": 7375,
+        "hargaBe": 7200,
+        "tp1": 7425,
+        "tp2": 7925,
+        "potensiPct": 3.8461538461538463,
+        "rr": 1.1,
+        "atrPct": 2.7654197359191777,
+        "risikoPct": 3.4965034965034967,
+        "ditundaPasar": false,
+        "pendekatan": [
+          "sniper",
+          "trend_rider"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.65,
+          "jmlFilter": 4,
+          "pendekatan": [
+            "sniper",
+            "trend_rider"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            7025,
+            7150
+          ],
+          "sl": 6900,
+          "tp1": 7425,
+          "tp2": 7925,
+          "jarakTrailing": 593,
+          "hariCek": "2026-12-02",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp7.025–Rp7.150. Batal bila pembukaan loncat >3% di atas Rp7.150 atau dibuka ≤ SL Rp6.900.",
+            "Stop loss awal: Rp6.900 (-3.5%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp593) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±2 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp7.425 (+3.8%) / Rp7.925 (+10.8%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Breakout",
+            "ket": "Menembus kanal 6975–7075"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 8,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP Kontinu + ≥84% Puncak 52W + Volatilitas Terkendali"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "be-trail",
+          "tanggalMasuk": "2026-11-19",
+          "hargaMasuk": 7150,
+          "tanggalKeluar": "2026-12-01",
+          "hargaKeluar": 7125,
+          "sudahTp1": true,
+          "hargaTp1": 7375,
+          "hariDitahan": 8,
+          "hasilPct": 0.9936144733948049
+        }
+      },
+      {
+        "kode": "LSIP",
+        "id": "idx:LSIP",
+        "nama": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794582138265,
+        "setup": "macd_turn",
+        "skor": 83,
+        "harga": 1585,
+        "areaBeli": [
+          1545,
+          1585
+        ],
+        "sl": 1440,
+        "tp1ScaleOut": 1655,
+        "hargaBe": 1595,
+        "tp1": 1790,
+        "tp2": 1820,
+        "potensiPct": 12.933753943217665,
+        "rr": 1.4137931034482758,
+        "atrPct": 3.763873137122358,
+        "risikoPct": 9.14826498422713,
+        "ditundaPasar": false,
+        "pendekatan": [
+          "sniper",
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.7,
+          "jmlFilter": 4,
+          "pendekatan": [
+            "sniper",
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1545,
+            1585
+          ],
+          "sl": 1440,
+          "tp1": 1790,
+          "tp2": 1820,
+          "jarakTrailing": 179,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp1.545–Rp1.585. Batal bila pembukaan loncat >3% di atas Rp1.585 atau dibuka ≤ SL Rp1.440.",
+            "Stop loss awal: Rp1.440 (-9.1%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp179) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp1.790 (+12.9%) / Rp1.820 (+14.8%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 11,
+            "label": "MACD Bullish Turn",
+            "ket": "Histogram MACD berbalik naik di atas SMA 20 dalam uptrend"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 8,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP Kontinu + ≥84% Puncak 52W + Volatilitas Terkendali"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "diam",
+          "tanggalMasuk": "2026-11-16",
+          "hargaMasuk": 1585,
+          "tanggalKeluar": "2026-11-26",
+          "hargaKeluar": 1570,
+          "sudahTp1": false,
+          "hargaTp1": null,
+          "hariDitahan": 8,
+          "hasilPct": -1.34199331916951
+        }
+      },
+      {
+        "kode": "PTBA",
+        "id": "idx:PTBA",
+        "nama": "PT Bukit Asam (Persero) Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794582138265,
+        "setup": "pullback",
+        "skor": 74,
+        "harga": 3200,
+        "areaBeli": [
+          3130,
+          3200
+        ],
+        "sl": 3050,
+        "tp1ScaleOut": 3370,
+        "hargaBe": 3220,
+        "tp1": 3420,
+        "tp2": 3790,
+        "potensiPct": 6.875000000000001,
+        "rr": 1.4666666666666666,
+        "atrPct": 4.650858058197401,
+        "risikoPct": 4.6875,
+        "ditundaPasar": false,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.6,
+          "jmlFilter": 4,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            3130,
+            3200
+          ],
+          "sl": 3050,
+          "tp1": 3420,
+          "tp2": 3790,
+          "jarakTrailing": 446,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp3.130–Rp3.200. Batal bila pembukaan loncat >3% di atas Rp3.200 atau dibuka ≤ SL Rp3.050.",
+            "Stop loss awal: Rp3.050 (-4.7%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp446) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp3.420 (+6.9%) / Rp3.790 (+18.4%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Pullback dalam uptrend",
+            "ket": "Tren naik, harga turun ke support/MA dengan RSI netral"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 8,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP Kontinu + ≥84% Puncak 52W + Volatilitas Terkendali"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "sl",
+          "tanggalMasuk": "2026-11-16",
+          "hargaMasuk": 3200,
+          "tanggalKeluar": "2026-11-18",
+          "hargaKeluar": 3050,
+          "sudahTp1": false,
+          "hargaTp1": null,
+          "hariDitahan": 2,
+          "hasilPct": -5.068178981527716
+        }
+      },
+      {
+        "kode": "PTBA",
+        "id": "idx:PTBA",
+        "nama": "PT Bukit Asam (Persero) Tbk",
+        "tanggalKeputusan": "2026-11-10",
+        "dikunci": 1794356951849,
+        "setup": null,
+        "skor": 65,
+        "harga": 2940,
+        "areaBeli": [
+          2860,
+          2940
+        ],
+        "sl": 2780,
+        "tp1ScaleOut": 3120,
+        "hargaBe": 2960,
+        "tp1": 3200,
+        "tp2": 3550,
+        "potensiPct": 8.843537414965986,
+        "rr": 1.625,
+        "atrPct": 5.2180391996228215,
+        "risikoPct": 5.442176870748299,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            2860,
+            2940
+          ],
+          "sl": 2780,
+          "tp1": 3200,
+          "tp2": 3550,
+          "jarakTrailing": 460,
+          "hariCek": "2026-11-24",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp2.860–Rp2.940. Batal bila pembukaan loncat >3% di atas Rp2.940 atau dibuka ≤ SL Rp2.780.",
+            "Stop loss awal: Rp2.780 (-5.4%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp460) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±24 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp3.200 (+8.8%) / Rp3.550 (+20.7%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "rr",
+            "bobot": 5,
+            "label": "Risk/reward ≥ 1,5",
+            "ket": "R/R 1.6"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "LSIP",
+        "id": "idx:LSIP",
+        "nama": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
+        "tanggalKeputusan": "2026-11-09",
+        "dikunci": 1794278329921,
+        "setup": "breakout",
+        "skor": 86,
+        "harga": 1515,
+        "areaBeli": [
+          1475,
+          1515
+        ],
+        "sl": 1440,
+        "tp1ScaleOut": 1590,
+        "hargaBe": 1525,
+        "tp1": 1670,
+        "tp2": 1790,
+        "potensiPct": 10.231023102310232,
+        "rr": 2.066666666666667,
+        "atrPct": 4.148848603945088,
+        "risikoPct": 4.9504950495049505,
+        "ditundaPasar": true,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": true,
+          "dekat52w": false,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.7,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1475,
+            1515
+          ],
+          "sl": 1440,
+          "tp1": 1670,
+          "tp2": 1790,
+          "jarakTrailing": 189,
+          "hariCek": "2026-11-23",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp1.475–Rp1.515. Batal bila pembukaan loncat >3% di atas Rp1.515 atau dibuka ≤ SL Rp1.440.",
+            "Stop loss awal: Rp1.440 (-5.0%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp189) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±23 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp1.670 (+10.2%) / Rp1.790 (+18.2%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Breakout",
+            "ket": "Menembus kanal 1460–1485"
+          },
+          {
+            "kode": "rr",
+            "bobot": 10,
+            "label": "Risk/reward ≥ 2",
+            "ket": "R/R 2.1"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "AKRA",
+        "id": "idx:AKRA",
+        "nama": "PT AKR Corporindo Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1793957085410,
+        "setup": "breakout",
+        "skor": 66,
+        "harga": 1370,
+        "areaBeli": [
+          1340,
+          1370
+        ],
+        "sl": 1305,
+        "tp1ScaleOut": 1440,
+        "hargaBe": 1380,
+        "tp1": 1460,
+        "tp2": 1540,
+        "potensiPct": 6.569343065693431,
+        "rr": 1.3846153846153846,
+        "atrPct": 4.548862152489706,
+        "risikoPct": 4.744525547445255,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1340,
+            1370
+          ],
+          "sl": 1305,
+          "tp1": 1460,
+          "tp2": 1540,
+          "jarakTrailing": 187,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp1.340–Rp1.370. Batal bila pembukaan loncat >3% di atas Rp1.370 atau dibuka ≤ SL Rp1.305.",
+            "Stop loss awal: Rp1.305 (-4.7%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp187) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp1.460 (+6.6%) / Rp1.540 (+12.4%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Breakout",
+            "ket": "Menembus kanal 1350–1350"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 49"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "sl",
+          "tanggalMasuk": "2026-11-09",
+          "hargaMasuk": 1365,
+          "tanggalKeluar": "2026-11-10",
+          "hargaKeluar": 1305,
+          "sudahTp1": false,
+          "hargaTp1": null,
+          "hariDitahan": 1,
+          "hasilPct": -4.777449210799178
+        }
+      },
+      {
+        "kode": "ASII",
+        "id": "idx:ASII",
+        "nama": "PT Astra International Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1794212997827,
+        "setup": null,
+        "skor": 56,
+        "harga": 5000,
+        "areaBeli": [
+          4900,
+          5000
+        ],
+        "sl": 4800,
+        "tp1ScaleOut": 5225,
+        "hargaBe": 5050,
+        "tp1": 5575,
+        "tp2": 5750,
+        "potensiPct": 11.5,
+        "rr": 2.875,
+        "atrPct": 3.86133336627287,
+        "risikoPct": 4,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": true,
+          "dekat52w": false,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.6,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            4900,
+            5000
+          ],
+          "sl": 4800,
+          "tp1": 5575,
+          "tp2": 5750,
+          "jarakTrailing": 579,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp4.900–Rp5.000. Batal bila pembukaan loncat >3% di atas Rp5.000 atau dibuka ≤ SL Rp4.800.",
+            "Stop loss awal: Rp4.800 (-4.0%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp579) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp5.575 (+11.5%) / Rp5.750 (+15.0%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "rr",
+            "bobot": 10,
+            "label": "Risk/reward ≥ 2",
+            "ket": "R/R 2.9"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 59"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "ERAA",
+        "id": "idx:ERAA",
+        "nama": "PT Erajaya Swasembada Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1794207582712,
+        "setup": null,
+        "skor": 65,
+        "harga": 492,
+        "areaBeli": [
+          468,
+          492
+        ],
+        "sl": 442,
+        "tp1ScaleOut": 530,
+        "hargaBe": 496,
+        "tp1": 575,
+        "tp2": 645,
+        "potensiPct": 16.869918699186993,
+        "rr": 1.66,
+        "atrPct": 7.122823524847977,
+        "risikoPct": 10.16260162601626,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": false,
+          "volTerkendali": false,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 0,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            468,
+            492
+          ],
+          "sl": 442,
+          "tp1": 575,
+          "tp2": 645,
+          "jarakTrailing": 105,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp468–Rp492. Batal bila pembukaan loncat >3% di atas Rp492 atau dibuka ≤ SL Rp442.",
+            "Stop loss awal: Rp442 (-10.2%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp105) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp575 (+16.9%) / Rp645 (+31.1%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "rr",
+            "bobot": 5,
+            "label": "Risk/reward ≥ 1,5",
+            "ket": "R/R 1.7"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "SMIL",
+        "id": "idx:SMIL",
+        "nama": "PT Sarana Mitra Luas Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1794207576752,
+        "setup": null,
+        "skor": 70,
+        "harga": 408,
+        "areaBeli": [
+          398,
+          408
+        ],
+        "sl": 386,
+        "tp1ScaleOut": 432,
+        "hargaBe": 412,
+        "tp1": 452,
+        "tp2": 500,
+        "potensiPct": 10.784313725490197,
+        "rr": 2,
+        "atrPct": 5.13796145951931,
+        "risikoPct": 5.392156862745098,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": false,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 1,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            398,
+            408
+          ],
+          "sl": 386,
+          "tp1": 452,
+          "tp2": 500,
+          "jarakTrailing": 63,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp398–Rp408. Batal bila pembukaan loncat >3% di atas Rp408 atau dibuka ≤ SL Rp386.",
+            "Stop loss awal: Rp386 (-5.4%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp63) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp452 (+10.8%) / Rp500 (+22.5%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "rr",
+            "bobot": 10,
+            "label": "Risk/reward ≥ 2",
+            "ket": "R/R 2.0"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "INDF",
+        "id": "idx:INDF",
+        "nama": "PT Indofood Sukses Makmur Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1794207573776,
+        "setup": "breakout",
+        "skor": 56,
+        "harga": 6875,
+        "areaBeli": [
+          6725,
+          6875
+        ],
+        "sl": 6475,
+        "tp1ScaleOut": 7125,
+        "hargaBe": 6925,
+        "tp1": 7200,
+        "tp2": 7450,
+        "potensiPct": 4.7272727272727275,
+        "rr": 0.8125,
+        "atrPct": 3.2980884012873184,
+        "risikoPct": 5.818181818181818,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            6725,
+            6875
+          ],
+          "sl": 6475,
+          "tp1": 7200,
+          "tp2": 7450,
+          "jarakTrailing": 680,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp6.725–Rp6.875. Batal bila pembukaan loncat >3% di atas Rp6.875 atau dibuka ≤ SL Rp6.475.",
+            "Stop loss awal: Rp6.475 (-5.8%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp680) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp7.200 (+4.7%) / Rp7.450 (+8.4%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Breakout",
+            "ket": "Menembus kanal 6550–6600"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 56"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "TAPG",
+        "id": "idx:TAPG",
+        "nama": "PT Triputra Agro Persada Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1794206154703,
+        "setup": null,
+        "skor": 74,
+        "harga": 1910,
+        "areaBeli": [
+          1870,
+          1910
+        ],
+        "sl": 1825,
+        "tp1ScaleOut": 2000,
+        "hargaBe": 1925,
+        "tp1": 2100,
+        "tp2": 2300,
+        "potensiPct": 9.947643979057592,
+        "rr": 2.235294117647059,
+        "atrPct": 4.329437640166168,
+        "risikoPct": 4.450261780104712,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": false,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.6,
+          "jmlFilter": 1,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1870,
+            1910
+          ],
+          "sl": 1825,
+          "tp1": 2100,
+          "tp2": 2300,
+          "jarakTrailing": 248,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp1.870–Rp1.910. Batal bila pembukaan loncat >3% di atas Rp1.910 atau dibuka ≤ SL Rp1.825.",
+            "Stop loss awal: Rp1.825 (-4.5%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp248) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp2.100 (+9.9%) / Rp2.300 (+20.4%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "rr",
+            "bobot": 10,
+            "label": "Risk/reward ≥ 2",
+            "ket": "R/R 2.2"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 48"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "PTBA",
+        "id": "idx:PTBA",
+        "nama": "PT Bukit Asam (Persero) Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1794206141994,
+        "setup": null,
+        "skor": 64,
+        "harga": 2980,
+        "areaBeli": [
+          2900,
+          2980
+        ],
+        "sl": 2810,
+        "tp1ScaleOut": 3180,
+        "hargaBe": 3000,
+        "tp1": 3200,
+        "tp2": 3650,
+        "potensiPct": 7.38255033557047,
+        "rr": 1.2941176470588236,
+        "atrPct": 5.64878858740847,
+        "risikoPct": 5.704697986577181,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": false,
+          "adaDistribusi": false,
+          "rasioHijau": 0.55,
+          "jmlFilter": 1,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            2900,
+            2980
+          ],
+          "sl": 2810,
+          "tp1": 3200,
+          "tp2": 3650,
+          "jarakTrailing": 505,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp2.900–Rp2.980. Batal bila pembukaan loncat >3% di atas Rp2.980 atau dibuka ≤ SL Rp2.810.",
+            "Stop loss awal: Rp2.810 (-5.7%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp505) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp3.200 (+7.4%) / Rp3.650 (+22.5%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 45"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "LSIP",
+        "id": "idx:LSIP",
+        "nama": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1793957085409,
+        "setup": "breakout",
+        "skor": 86,
+        "harga": 1505,
+        "areaBeli": [
+          1475,
+          1505
+        ],
+        "sl": 1440,
+        "tp1ScaleOut": 1580,
+        "hargaBe": 1515,
+        "tp1": 1660,
+        "tp2": 1790,
+        "potensiPct": 10.299003322259136,
+        "rr": 2.3846153846153846,
+        "atrPct": 4.216564216185805,
+        "risikoPct": 4.318936877076411,
+        "ditundaPasar": true,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": true,
+          "dekat52w": false,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.65,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1475,
+            1505
+          ],
+          "sl": 1440,
+          "tp1": 1660,
+          "tp2": 1790,
+          "jarakTrailing": 190,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp1.475–Rp1.505. Batal bila pembukaan loncat >3% di atas Rp1.505 atau dibuka ≤ SL Rp1.440.",
+            "Stop loss awal: Rp1.440 (-4.3%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp190) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp1.660 (+10.3%) / Rp1.790 (+18.9%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Breakout",
+            "ket": "Menembus kanal 1460–1485"
+          },
+          {
+            "kode": "rr",
+            "bobot": 10,
+            "label": "Risk/reward ≥ 2",
+            "ket": "R/R 2.4"
+          },
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-09"
+        }
+      },
+      {
+        "kode": "INDF",
+        "id": "idx:INDF",
+        "nama": "PT Indofood Sukses Makmur Tbk",
+        "tanggalKeputusan": "2026-11-05",
+        "dikunci": 1793956634085,
+        "setup": "breakout",
+        "skor": 62,
+        "harga": 6725,
+        "areaBeli": [
+          6600,
+          6725
+        ],
+        "sl": 6475,
+        "tp1ScaleOut": 6975,
+        "hargaBe": 6775,
+        "tp1": 6975,
+        "tp2": 7175,
+        "potensiPct": 3.717472118959108,
+        "rr": 1,
+        "atrPct": 3.2878582627841513,
+        "risikoPct": 3.717472118959108,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            6600,
+            6725
+          ],
+          "sl": 6475,
+          "tp1": 6975,
+          "tp2": 7175,
+          "jarakTrailing": 663,
+          "hariCek": "2026-11-19",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp6.600–Rp6.725. Batal bila pembukaan loncat >3% di atas Rp6.725 atau dibuka ≤ SL Rp6.475.",
+            "Stop loss awal: Rp6.475 (-3.7%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp663) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±19 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp6.975 (+3.7%) / Rp7.175 (+6.7%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "setup",
+            "bobot": 12,
+            "label": "Breakout",
+            "ket": "Menembus kanal 6550–6600"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 51"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-06"
+        }
+      },
+      {
+        "kode": "PTBA",
+        "id": "idx:PTBA",
+        "nama": "PT Bukit Asam (Persero) Tbk",
+        "tanggalKeputusan": "2026-11-04",
+        "dikunci": 1793823224065,
+        "setup": null,
+        "skor": 64,
+        "harga": 3020,
+        "areaBeli": [
+          2930,
+          3020
+        ],
+        "sl": 2840,
+        "tp1ScaleOut": 3230,
+        "hargaBe": 3040,
+        "tp1": 3200,
+        "tp2": 3720,
+        "potensiPct": 5.960264900662252,
+        "rr": 1,
+        "atrPct": 5.810071785989929,
+        "risikoPct": 5.960264900662252,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": false,
+          "adaDistribusi": false,
+          "rasioHijau": 0.5,
+          "jmlFilter": 1,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            2930,
+            3020
+          ],
+          "sl": 2840,
+          "tp1": 3200,
+          "tp2": 3720,
+          "jarakTrailing": 526,
+          "hariCek": "2026-11-18",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp2.930–Rp3.020. Batal bila pembukaan loncat >3% di atas Rp3.020 atau dibuka ≤ SL Rp2.840.",
+            "Stop loss awal: Rp2.840 (-6.0%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp526) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±18 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp3.200 (+6.0%) / Rp3.720 (+23.2%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "di-atas-200",
+            "bobot": 6,
+            "label": "Di atas SMA 200",
+            "ket": "Tren jangka panjang naik"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 46"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-06"
+        }
+      },
+      {
+        "kode": "INDF",
+        "id": "idx:INDF",
+        "nama": "PT Indofood Sukses Makmur Tbk",
+        "tanggalKeputusan": "2026-11-04",
+        "dikunci": 1793823224065,
+        "setup": null,
+        "skor": 55,
+        "harga": 6600,
+        "areaBeli": [
+          6500,
+          6600
+        ],
+        "sl": 6375,
+        "tp1ScaleOut": 6850,
+        "hargaBe": 6650,
+        "tp1": 6975,
+        "tp2": 7175,
+        "potensiPct": 5.681818181818182,
+        "rr": 1.6666666666666667,
+        "atrPct": 3.316455191621537,
+        "risikoPct": 3.4090909090909087,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "transaksi": 1052,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": false,
+          "fipKontinu": false,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "adaDistribusi": false,
+          "rasioHijau": 0.45,
+          "jmlFilter": 2,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "28,1%",
+          "pfHistoris": "1,18",
+          "rataHistoris": "+0,6%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            6500,
+            6600
+          ],
+          "sl": 6375,
+          "tp1": 6975,
+          "tp2": 7175,
+          "jarakTrailing": 657,
+          "hariCek": "2026-11-18",
+          "hariBatas": "2026-11-18",
+          "wajibJualAkhirLomba": true,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp6.500–Rp6.600. Batal bila pembukaan loncat >3% di atas Rp6.600 atau dibuka ≤ SL Rp6.375.",
+            "Stop loss awal: Rp6.375 (-3.4%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp657) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±18 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas akhir lomba (18 Nov): WAJIB jual seluruh posisi (cash out) sebelum penutupan karena penilaian akhir menggunakan Realized Value (saldo kas). Target Rp6.975 (+5.7%) / Rp7.175 (+8.7%) hanya acuan."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "rr",
+            "bobot": 5,
+            "label": "Risk/reward ≥ 1,5",
+            "ket": "R/R 1.7"
+          },
+          {
+            "kode": "50-di-atas-200",
+            "bobot": 4,
+            "label": "SMA 50 > SMA 200",
+            "ket": "Golden cross masih berlaku"
+          },
+          {
+            "kode": "rsi-sehat",
+            "bobot": 4,
+            "label": "RSI sehat",
+            "ket": "RSI 46"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "be-trail",
+          "tanggalMasuk": "2026-11-05",
+          "hargaMasuk": 6600,
+          "tanggalKeluar": "2026-11-06",
+          "hargaKeluar": 6650,
+          "sudahTp1": true,
+          "hargaTp1": 6850,
+          "hariDitahan": 1,
+          "hasilPct": 1.864249080924063
+        }
+      }
+    ]
+  },
+  "screener:idx": {
+    "aktif": [
+      {
+        "kode": "INDF",
+        "id": "idx:INDF",
+        "nama": "PT Indofood Sukses Makmur Tbk",
+        "tanggalKeputusan": "2026-12-04",
+        "dikunci": 1796393971903,
+        "setup": null,
+        "skor": 100,
+        "harga": 7425,
+        "areaBeli": [
+          7350,
+          7425
+        ],
+        "sl": 7125,
+        "tp1ScaleOut": 7575,
+        "hargaBe": 7475,
+        "tp1": 7725,
+        "tp2": 7900,
+        "potensiPct": 4.04,
+        "rr": 1,
+        "atrPct": 1.85,
+        "risikoPct": 4.04,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "sniper",
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.85,
+          "pendekatan": [
+            "sniper",
+            "trend_rider",
+            "macd_pullback"
+          ],
+          "bottomReversal": false
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            7350,
+            7425
+          ],
+          "sl": 7125,
+          "tp1": 7725,
+          "tp2": 7900,
+          "jarakTrailing": 412,
+          "hariCek": "2026-12-18",
+          "hariBatas": "2027-01-15",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp7.350–Rp7.425. Batal bila pembukaan loncat >3% di atas Rp7.425 atau dibuka ≤ SL Rp7.125.",
+            "Stop loss awal: Rp7.125 (-4.0%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp412) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±18 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±15 Jan): jual dan putar modal. Target Rp7.725 (+4.0%) / Rp7.900 (+6.4%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "breakout",
+            "bobot": 8,
+            "label": "Dekat puncak 52 minggu",
+            "ket": "Harga dalam 3% dari tertinggi setahun"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (85% hari terjaga)"
+          },
+          {
+            "kode": "golden",
+            "bobot": 6,
+            "label": "Baru golden cross",
+            "ket": "MA50 baru saja melewati MA200"
+          }
+        ]
+      },
+      {
+        "kode": "BTPS",
+        "id": "idx:BTPS",
+        "nama": "PT Bank BTPN Syariah Tbk",
+        "tanggalKeputusan": "2026-12-08",
+        "dikunci": 1796734663779,
+        "setup": null,
+        "skor": 88,
+        "harga": 1115,
+        "areaBeli": [
+          1105,
+          1115
+        ],
+        "sl": 1065,
+        "tp1ScaleOut": 1140,
+        "hargaBe": 1125,
+        "tp1": 1165,
+        "tp2": 1200,
+        "potensiPct": 4.48,
+        "rr": 1,
+        "atrPct": 2.18,
+        "risikoPct": 4.48,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "trend_rider"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.7,
+          "pendekatan": [
+            "trend_rider"
+          ],
+          "bottomReversal": false
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1105,
+            1115
+          ],
+          "sl": 1065,
+          "tp1": 1165,
+          "tp2": 1200,
+          "jarakTrailing": 73,
+          "hariCek": "2026-12-22",
+          "hariBatas": "2027-01-19",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp1.105–Rp1.115. Batal bila pembukaan loncat >3% di atas Rp1.115 atau dibuka ≤ SL Rp1.065.",
+            "Stop loss awal: Rp1.065 (-4.5%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp73) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±22 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±19 Jan): jual dan putar modal. Target Rp1.165 (+4.5%) / Rp1.200 (+7.6%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (70% hari terjaga)"
+          },
+          {
+            "kode": "golden",
+            "bobot": 6,
+            "label": "Baru golden cross",
+            "ket": "MA50 baru saja melewati MA200"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 6,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP + ≥84% Puncak 52W + Volatilitas Tenang"
+          }
+        ]
+      }
+    ],
+    "riwayat": [
+      {
+        "kode": "LPIN",
+        "id": "idx:LPIN",
+        "nama": "PT Multi Prima Sejahtera Tbk",
+        "tanggalKeputusan": "2026-11-25",
+        "dikunci": 1795618613043,
+        "setup": null,
+        "skor": 91,
+        "harga": 464,
+        "areaBeli": [
+          460,
+          464
+        ],
+        "sl": 446,
+        "tp1ScaleOut": 474,
+        "hargaBe": 468,
+        "tp1": 482,
+        "tp2": 496,
+        "potensiPct": 3.88,
+        "rr": 1,
+        "atrPct": 1.94,
+        "risikoPct": 3.88,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.65,
+          "pendekatan": [],
+          "bottomReversal": false
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            460,
+            464
+          ],
+          "sl": 446,
+          "tp1": 482,
+          "tp2": 496,
+          "jarakTrailing": 27,
+          "hariCek": "2026-12-09",
+          "hariBatas": "2027-01-06",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp460–Rp464. Batal bila pembukaan loncat >3% di atas Rp464 atau dibuka ≤ SL Rp446.",
+            "Stop loss awal: Rp446 (-3.9%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp27) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±9 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±6 Jan): jual dan putar modal. Target Rp482 (+3.9%) / Rp496 (+6.9%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "pullback-ma",
+            "bobot": 8,
+            "label": "Pullback Uptrend",
+            "ket": "Pantulan di dekat MA20/MA50 dengan RSI sehat"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (65% hari terjaga)"
+          },
+          {
+            "kode": "golden",
+            "bobot": 6,
+            "label": "Baru golden cross",
+            "ket": "MA50 baru saja melewati MA200"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "diam",
+          "tanggalMasuk": "2026-11-26",
+          "hargaMasuk": 464,
+          "tanggalKeluar": "2026-12-08",
+          "hargaKeluar": 452,
+          "sudahTp1": false,
+          "hargaTp1": null,
+          "hariDitahan": 8,
+          "hasilPct": -2.975278461617925
+        }
+      },
+      {
+        "kode": "PBID",
+        "id": "idx:PBID",
+        "nama": "PT Panca Budi Idaman Tbk",
+        "tanggalKeputusan": "2026-11-26",
+        "dikunci": 1795698016283,
+        "setup": null,
+        "skor": 91,
+        "harga": 625,
+        "areaBeli": [
+          620,
+          625
+        ],
+        "sl": 600,
+        "tp1ScaleOut": 635,
+        "hargaBe": 630,
+        "tp1": 650,
+        "tp2": 665,
+        "potensiPct": 4,
+        "rr": 1,
+        "atrPct": 1.9,
+        "risikoPct": 4,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.7,
+          "pendekatan": [],
+          "bottomReversal": false
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            620,
+            625
+          ],
+          "sl": 600,
+          "tp1": 650,
+          "tp2": 665,
+          "jarakTrailing": 36,
+          "hariCek": "2026-12-10",
+          "hariBatas": "2027-01-07",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp620–Rp625. Batal bila pembukaan loncat >3% di atas Rp625 atau dibuka ≤ SL Rp600.",
+            "Stop loss awal: Rp600 (-4.0%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp36) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±10 Des): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±7 Jan): jual dan putar modal. Target Rp650 (+4.0%) / Rp665 (+6.4%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "breakout",
+            "bobot": 8,
+            "label": "Dekat puncak 52 minggu",
+            "ket": "Harga dalam 3% dari tertinggi setahun"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (70% hari terjaga)"
+          },
+          {
+            "kode": "macd-turn",
+            "bobot": 6,
+            "label": "MACD Bullish Turn",
+            "ket": "Momentum MACD menguat di atas MA20"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "be-trail",
+          "tanggalMasuk": "2026-11-27",
+          "hargaMasuk": 620,
+          "tanggalKeluar": "2026-12-04",
+          "hargaKeluar": 636.75,
+          "sudahTp1": true,
+          "hargaTp1": 635,
+          "hariDitahan": 5,
+          "hasilPct": 2.15085637672523
+        }
+      },
+      {
+        "kode": "BDMN",
+        "id": "idx:BDMN",
+        "nama": "PT Bank Danamon Indonesia Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794583445514,
+        "setup": null,
+        "skor": 90,
+        "harga": 4700,
+        "areaBeli": [
+          4640,
+          4700
+        ],
+        "sl": 4490,
+        "tp1ScaleOut": 4820,
+        "hargaBe": 4730,
+        "tp1": 4930,
+        "tp2": 5075,
+        "potensiPct": 4.8936170212765955,
+        "rr": 1.1,
+        "atrPct": 2.23,
+        "risikoPct": 4.468085106382979,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.5,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            4640,
+            4700
+          ],
+          "sl": 4490,
+          "tp1": 4930,
+          "tp2": 5075,
+          "jarakTrailing": 314,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-12-25",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp4.640–Rp4.700. Batal bila pembukaan loncat >3% di atas Rp4.700 atau dibuka ≤ SL Rp4.490.",
+            "Stop loss awal: Rp4.490 (-4.5%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp314) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±25 Des): jual dan putar modal. Target Rp4.930 (+4.9%) / Rp5.075 (+8.0%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "pullback-ma",
+            "bobot": 8,
+            "label": "Pullback Uptrend",
+            "ket": "Pantulan di dekat MA20/MA50 dengan RSI sehat"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (50% hari terjaga)"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 6,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP + ≥84% Puncak 52W + Volatilitas Tenang"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "be-trail",
+          "tanggalMasuk": "2026-11-16",
+          "hargaMasuk": 4700,
+          "tanggalKeluar": "2026-11-26",
+          "hargaKeluar": 4730,
+          "sudahTp1": true,
+          "hargaTp1": 4820,
+          "hariDitahan": 8,
+          "hasilPct": 1.1899703636035208
+        }
+      },
+      {
+        "kode": "ASGR",
+        "id": "idx:ASGR",
+        "nama": "PT Astra Graphia Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794583445514,
+        "setup": null,
+        "skor": 93,
+        "harga": 2440,
+        "areaBeli": [
+          2410,
+          2440
+        ],
+        "sl": 2320,
+        "tp1ScaleOut": 2510,
+        "hargaBe": 2460,
+        "tp1": 2560,
+        "tp2": 2650,
+        "potensiPct": 4.918032786885246,
+        "rr": 1,
+        "atrPct": 2.39,
+        "risikoPct": 4.918032786885246,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.65,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            2410,
+            2440
+          ],
+          "sl": 2320,
+          "tp1": 2560,
+          "tp2": 2650,
+          "jarakTrailing": 175,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-12-25",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp2.410–Rp2.440. Batal bila pembukaan loncat >3% di atas Rp2.440 atau dibuka ≤ SL Rp2.320.",
+            "Stop loss awal: Rp2.320 (-4.9%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp175) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±25 Des): jual dan putar modal. Target Rp2.560 (+4.9%) / Rp2.650 (+8.6%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "pullback-ma",
+            "bobot": 8,
+            "label": "Pullback Uptrend",
+            "ket": "Pantulan di dekat MA20/MA50 dengan RSI sehat"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (65% hari terjaga)"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 6,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP + ≥84% Puncak 52W + Volatilitas Tenang"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "selesai",
+          "alasan": "be-trail",
+          "tanggalMasuk": "2026-11-16",
+          "hargaMasuk": 2440,
+          "tanggalKeluar": "2026-11-23",
+          "hargaKeluar": 2516.7152,
+          "sudahTp1": true,
+          "hargaTp1": 2510,
+          "hariDitahan": 5,
+          "hasilPct": 2.5950502934123376
+        }
+      },
+      {
+        "kode": "PTBA",
+        "id": "idx:PTBA",
+        "nama": "PT Bukit Asam (Persero) Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794582427390,
+        "setup": null,
+        "skor": 94,
+        "harga": 3200,
+        "areaBeli": [
+          3130,
+          3200
+        ],
+        "sl": 2960,
+        "tp1ScaleOut": 3340,
+        "hargaBe": 3220,
+        "tp1": 3460,
+        "tp2": 3630,
+        "potensiPct": 8.125,
+        "rr": 1.08,
+        "atrPct": 3.74,
+        "risikoPct": 7.5,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.6,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            3130,
+            3200
+          ],
+          "sl": 2960,
+          "tp1": 3460,
+          "tp2": 3630,
+          "jarakTrailing": 359,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-12-25",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp3.130–Rp3.200. Batal bila pembukaan loncat >3% di atas Rp3.200 atau dibuka ≤ SL Rp2.960.",
+            "Stop loss awal: Rp2.960 (-7.5%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp359) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±25 Des): jual dan putar modal. Target Rp3.460 (+8.1%) / Rp3.630 (+13.4%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "pullback-ma",
+            "bobot": 8,
+            "label": "Pullback Uptrend",
+            "ket": "Pantulan di dekat MA20/MA50 dengan RSI sehat"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (60% hari terjaga)"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 6,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP + ≥84% Puncak 52W + Volatilitas Tenang"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "TGKA",
+        "id": "idx:TGKA",
+        "nama": "PT Tigaraksa Satria Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794582140028,
+        "setup": null,
+        "skor": 95,
+        "harga": 4990,
+        "areaBeli": [
+          4910,
+          4990
+        ],
+        "sl": 4700,
+        "tp1ScaleOut": 5150,
+        "hargaBe": 5025,
+        "tp1": 5300,
+        "tp2": 5500,
+        "potensiPct": 6.212424849699398,
+        "rr": 1.07,
+        "atrPct": 2.86,
+        "risikoPct": 5.811623246492986,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.55,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            4910,
+            4990
+          ],
+          "sl": 4700,
+          "tp1": 5300,
+          "tp2": 5500,
+          "jarakTrailing": 428,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-12-25",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp4.910–Rp4.990. Batal bila pembukaan loncat >3% di atas Rp4.990 atau dibuka ≤ SL Rp4.700.",
+            "Stop loss awal: Rp4.700 (-5.8%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp428) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±25 Des): jual dan putar modal. Target Rp5.300 (+6.2%) / Rp5.500 (+10.2%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "pocket-pivot",
+            "bobot": 10,
+            "label": "Pocket Pivot Jurnal",
+            "ket": "Akumulasi volume di dekat puncak 20 hari dalam tren sehat"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (55% hari terjaga)"
+          },
+          {
+            "kode": "akumulasi",
+            "bobot": 8,
+            "label": "Volume melonjak, harga naik",
+            "ket": "Volume 2.6× rata-rata 3 bulan"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "AALI",
+        "id": "idx:AALI",
+        "nama": "PT Astra Agro Lestari Tbk",
+        "tanggalKeputusan": "2026-11-13",
+        "dikunci": 1794582140028,
+        "setup": null,
+        "skor": 100,
+        "harga": 9900,
+        "areaBeli": [
+          9725,
+          9900
+        ],
+        "sl": 9300,
+        "tp1ScaleOut": 10250,
+        "hargaBe": 9975,
+        "tp1": 10525,
+        "tp2": 10950,
+        "potensiPct": 6.313131313131313,
+        "rr": 1.04,
+        "atrPct": 2.98,
+        "risikoPct": 6.0606060606060606,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "sniper",
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.6,
+          "pendekatan": [
+            "sniper",
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            9725,
+            9900
+          ],
+          "sl": 9300,
+          "tp1": 10525,
+          "tp2": 10950,
+          "jarakTrailing": 885,
+          "hariCek": "2026-11-27",
+          "hariBatas": "2026-12-25",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp9.725–Rp9.900. Batal bila pembukaan loncat >3% di atas Rp9.900 atau dibuka ≤ SL Rp9.300.",
+            "Stop loss awal: Rp9.300 (-6.1%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp885) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±27 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±25 Des): jual dan putar modal. Target Rp10.525 (+6.3%) / Rp10.950 (+10.6%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "breakout",
+            "bobot": 8,
+            "label": "Dekat puncak 52 minggu",
+            "ket": "Harga dalam 3% dari tertinggi setahun"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (60% hari terjaga)"
+          },
+          {
+            "kode": "macd-turn",
+            "bobot": 6,
+            "label": "MACD Bullish Turn",
+            "ket": "Momentum MACD menguat di atas MA20"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "MPMX",
+        "id": "idx:MPMX",
+        "nama": "PT Mitra Pinasthika Mustika Tbk",
+        "tanggalKeputusan": "2026-11-06",
+        "dikunci": 1793956636193,
+        "setup": null,
+        "skor": 89,
+        "harga": 1080,
+        "areaBeli": [
+          1070,
+          1080
+        ],
+        "sl": 1040,
+        "tp1ScaleOut": 1100,
+        "hargaBe": 1090,
+        "tp1": 1115,
+        "tp2": 1140,
+        "potensiPct": 3.2407407407407405,
+        "rr": 0.88,
+        "atrPct": 1.64,
+        "risikoPct": 3.7037037037037033,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.6,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1070,
+            1080
+          ],
+          "sl": 1040,
+          "tp1": 1115,
+          "tp2": 1140,
+          "jarakTrailing": 53,
+          "hariCek": "2026-11-20",
+          "hariBatas": "2026-12-18",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp1.070–Rp1.080. Batal bila pembukaan loncat >3% di atas Rp1.080 atau dibuka ≤ SL Rp1.040.",
+            "Stop loss awal: Rp1.040 (-3.7%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp53) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±20 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±18 Des): jual dan putar modal. Target Rp1.115 (+3.2%) / Rp1.140 (+5.6%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (60% hari terjaga)"
+          },
+          {
+            "kode": "golden",
+            "bobot": 6,
+            "label": "Baru golden cross",
+            "ket": "MA50 baru saja melewati MA200"
+          },
+          {
+            "kode": "macd-turn",
+            "bobot": 6,
+            "label": "MACD Bullish Turn",
+            "ket": "Momentum MACD menguat di atas MA20"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "AALI",
+        "id": "idx:AALI",
+        "nama": "PT Astra Agro Lestari Tbk",
+        "tanggalKeputusan": "2026-11-04",
+        "dikunci": 1793823551366,
+        "setup": null,
+        "skor": 97,
+        "harga": 9525,
+        "areaBeli": [
+          9250,
+          9450
+        ],
+        "sl": 8750,
+        "tp1ScaleOut": 9850,
+        "hargaBe": 9525,
+        "tp1": 10200,
+        "tp2": 10700,
+        "potensiPct": 7.086614173228346,
+        "rr": 1.07,
+        "atrPct": 3.69,
+        "risikoPct": 8.136482939632545,
+        "ditundaPasar": true,
+        "pendekatan": [
+          "trend_rider",
+          "macd_pullback"
+        ],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.5,
+          "pendekatan": [
+            "trend_rider",
+            "macd_pullback"
+          ]
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            9250,
+            9450
+          ],
+          "sl": 8750,
+          "tp1": 10200,
+          "tp2": 10700,
+          "jarakTrailing": 1054,
+          "hariCek": "2026-11-18",
+          "hariBatas": "2026-12-16",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG sedang di bawah SMA 50: uji mundur hanya masuk saat IHSG > SMA 50. Bila tetap masuk, maksimal 50% porsi normal.",
+          "langkah": [
+            "Area beli: antre di Rp9.250–Rp9.450. Batal bila pembukaan loncat >3% di atas Rp9.450 atau dibuka ≤ SL Rp8.750.",
+            "Stop loss awal: Rp8.750 (-8.1%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp1.054) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±18 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±16 Des): jual dan putar modal. Target Rp10.200 (+7.1%) / Rp10.700 (+12.3%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (50% hari terjaga)"
+          },
+          {
+            "kode": "macd-turn",
+            "bobot": 6,
+            "label": "MACD Bullish Turn",
+            "ket": "Momentum MACD menguat di atas MA20"
+          },
+          {
+            "kode": "jurnal-5",
+            "bobot": 6,
+            "label": "Lolos 4 Filter Jurnal",
+            "ket": "Dual Momentum + FIP + ≥84% Puncak 52W + Volatilitas Tenang"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "direvisi",
+          "alasan": "diganti ke Top Pick penutupan terbaru",
+          "tanggalKeluar": "2026-11-13"
+        }
+      },
+      {
+        "kode": "MPMX",
+        "id": "idx:MPMX",
+        "nama": "PT Mitra Pinasthika Mustika Tbk",
+        "tanggalKeputusan": "2026-11-04",
+        "dikunci": 1793823551366,
+        "setup": null,
+        "skor": 91,
+        "harga": 1050,
+        "areaBeli": [
+          1035,
+          1040
+        ],
+        "sl": 1010,
+        "tp1ScaleOut": 1055,
+        "hargaBe": 1050,
+        "tp1": 1070,
+        "tp2": 1090,
+        "potensiPct": 1.9047619047619049,
+        "rr": 1,
+        "atrPct": 1.38,
+        "risikoPct": 3.8095238095238098,
+        "ditundaPasar": false,
+        "pendekatan": [],
+        "pendekatanUtama": {
+          "kode": "tahan",
+          "nama": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "transaksi": 1051,
+          "periode": "Agu 2022 – Okt 2026"
+        },
+        "jurnal": {
+          "dualMomentum": true,
+          "fipKontinu": true,
+          "dekat52w": true,
+          "volTerkendali": true,
+          "jmlFilter": 4,
+          "rasioHijau": 0.65,
+          "pendekatan": []
+        },
+        "strategiEksekusi": {
+          "gaya": "Tahan & Trailing 3 ATR",
+          "winRateHistoris": "33,6%",
+          "pfHistoris": "1,35",
+          "rataHistoris": "+1,0%",
+          "periodeUji": "Agu 2022 – Okt 2026",
+          "areaBeli": [
+            1035,
+            1040
+          ],
+          "sl": 1010,
+          "tp1": 1070,
+          "tp2": 1090,
+          "jarakTrailing": 43,
+          "hariCek": "2026-11-18",
+          "hariBatas": "2026-12-16",
+          "wajibJualAkhirLomba": false,
+          "catatanPasar": "IHSG mendukung (> SMA 50): boleh porsi penuh (maksimal 20–25% modal per saham).",
+          "langkah": [
+            "Area beli: antre di Rp1.035–Rp1.040. Batal bila pembukaan loncat >3% di atas Rp1.040 atau dibuka ≤ SL Rp1.010.",
+            "Stop loss awal: Rp1.010 (-3.8%). Jual seluruh posisi bila tersentuh.",
+            "Stop ikut naik: jaga stop 3 ATR (≈ Rp43) di bawah harga tertinggi sejak beli, dan jangan pernah diturunkan. Jangan jual sebagian di target.",
+            "Hari bursa ke-10 (±18 Nov): bila penutupan masih di bawah harga beli → jual besok pagi.",
+            "Batas 30 hari bursa (±16 Des): jual dan putar modal. Target Rp1.070 (+1.9%) / Rp1.090 (+3.8%) hanya acuan, bukan perintah jual."
+          ]
+        },
+        "sinyal": [
+          {
+            "kode": "uptrend",
+            "bobot": 12,
+            "label": "Uptrend",
+            "ket": "Harga > MA50 > MA200"
+          },
+          {
+            "kode": "pullback-ma",
+            "bobot": 8,
+            "label": "Pullback Uptrend",
+            "ket": "Pantulan di dekat MA20/MA50 dengan RSI sehat"
+          },
+          {
+            "kode": "fip-kontinu",
+            "bobot": 8,
+            "label": "Tren Kontinu (FIP)",
+            "ket": "Naik bertahap mengalahkan indeks (65% hari terjaga)"
+          },
+          {
+            "kode": "golden",
+            "bobot": 6,
+            "label": "Baru golden cross",
+            "ket": "MA50 baru saja melewati MA200"
+          }
+        ],
+        "hasilAkhir": {
+          "status": "kedaluwarsa",
+          "alasan": "tidak menyentuh area beli dalam 2 hari bursa",
+          "tanggalKeluar": "2026-11-06"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "pantau-pasar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dasbor lokal: harga, candle, fundamental, berita, dan alert untuk saham IDX dan kripto (Indodax)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

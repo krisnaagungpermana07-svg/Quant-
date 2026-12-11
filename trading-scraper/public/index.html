@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pantau Pasar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 12l4-5 3 3 5-7' fill='none' stroke='%232a78d6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="kepala">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17 9 12l4 3 7-9M15 6h5v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div class="brand-copy"><h1>Pantau Pasar</h1><span>Saham &amp; kripto</span></div>
+    </div>
+    <nav class="nav" aria-label="Tampilan">
+      <button type="button" data-tampilan="dasbor" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Dasbor</button>
+      <button type="button" data-tampilan="makro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>Makro</button>
+      <button type="button" data-tampilan="screener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M7 12h10M10 19h4"/><circle cx="8" cy="5" r="2"/><circle cx="16" cy="12" r="2"/></svg>Screener</button>
+      <button type="button" data-tampilan="investasi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 20V11l4-3 4 4 6-7M15 5h4v4"/></svg>Investasi</button>
+      <button type="button" data-tampilan="quant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 4H6l6 8-6 8h12"/></svg>Quant</button>
+      <button type="button" data-tampilan="lomba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v6a4 4 0 0 1-8 0V3ZM8 5H4v2a4 4 0 0 0 4 4M16 5h4v2a4 4 0 0 1-4 4M12 13v5M8 21h8M9 18h6"/></svg>Lomba</button>
+    </nav>
+    <span id="status" class="status" data-keadaan="menyambung">menyambung…</span>
+    <span class="spasi"></span>
+    <button id="tombol-notif" class="tombol-teks" type="button" hidden>Aktifkan notifikasi</button>
+    <button id="tombol-tema" class="tombol-teks" type="button" title="Ganti tema">Tema: otomatis</button>
+  </header>
+
+  <section class="page-intro" aria-labelledby="page-title">
+    <div>
+      <h2 id="page-title">Ruang pantau Anda.</h2>
+      <p id="page-description" class="page-description">Harga, grafik, dan kabar pasar dalam satu tempat.</p>
+    </div>
+    <div class="market-tags" aria-label="Cakupan pasar">
+      <button type="button" class="market-tag-btn" data-jelajah-pasar="idx" title="Cari &amp; jelajahi 500 saham IDX"><i aria-hidden="true"></i>500 saham IDX</button>
+      <button type="button" class="market-tag-btn" data-jelajah-pasar="kripto" title="Cari &amp; jelajahi Kripto USDT">Kripto USDT</button>
+    </div>
+  </section>
+
+  <div class="tata" id="dasbor">
+    <aside class="samping">
+      <section class="kartu">
+        <div class="kartu-kepala">
+          <h2>Daftar pantau <span id="watchlist-count" class="section-caption">0 aset</span></h2>
+          <button id="toggle-tambah" class="tombol-lipat" type="button" aria-expanded="false" aria-controls="form-tambah" title="Tambah simbol baru">+ Tambah</button>
+        </div>
+        <div class="wl-saring">
+          <div class="segmen segmen-kecil" id="wl-filter-pasar" role="group" aria-label="Saring pasar">
+            <button type="button" data-wl-pasar="semua" aria-pressed="true">Semua</button>
+            <button type="button" data-wl-pasar="idx" aria-pressed="false">IDX</button>
+            <button type="button" data-wl-pasar="kripto" aria-pressed="false">Kripto</button>
+          </div>
+          <form id="form-cari" class="wl-cari-baris" role="search" autocomplete="off">
+            <input id="wl-cari" type="search" placeholder="Cari saham IDX / kripto… (/)" aria-label="Cari saham IDX atau kripto" autocomplete="off">
+            <button id="tombol-cari" type="submit" class="tombol-cari">Cari</button>
+          </form>
+        </div>
+        <div id="watchlist" class="watchlist"></div>
+        <form id="form-tambah" class="form-baris form-lipat" autocomplete="off" hidden>
+          <select id="tambah-pasar" aria-label="Pasar">
+            <option value="idx">Saham IDX</option>
+            <option value="global">Kripto (USDT)</option>
+          </select>
+          <input id="tambah-kode" placeholder="mis. BBCA" aria-label="Kode" required>
+          <button type="submit">Simpan</button>
+        </form>
+        <p id="galat-tambah" class="galat" role="alert"></p>
+      </section>
+
+      <section class="kartu">
+        <div class="kartu-kepala">
+          <h2>Alert harga <span id="alert-count" class="section-caption">0 aktif</span></h2>
+          <button id="toggle-alert" class="tombol-lipat" type="button" aria-expanded="false" aria-controls="form-alert" title="Pasang alert baru">+ Alert</button>
+        </div>
+        <div id="daftar-alert" class="daftar-alert"></div>
+        <form id="form-alert" class="form-alert form-lipat" autocomplete="off" hidden>
+          <div class="form-alert-judul">Alert baru untuk <strong id="alert-simbol">–</strong></div>
+          <div class="form-baris">
+            <select id="alert-kondisi" aria-label="Kondisi"></select>
+            <input id="alert-nilai" type="number" step="any" min="0" aria-label="Nilai" required>
+            <button type="submit">Pasang</button>
+          </div>
+        </form>
+        <p id="galat-alert" class="galat" role="alert"></p>
+      </section>
+    </aside>
+
+    <main class="utama">
+      <section class="kartu kartu-grafik" id="kartu-grafik">
+        <div class="judul-simbol">
+          <h2 id="sim-label">–</h2>
+          <span id="sim-nama" class="redup"></span>
+          <span class="spasi"></span>
+          <strong id="sim-harga" class="harga-besar">–</strong>
+          <span id="sim-ubah" class="ubah"></span>
+          <span id="sim-data" class="redup kecil" hidden></span>
+        </div>
+
+        <div class="kontrol tv-toolbar">
+          <div class="segmen" id="pilih-tf" role="group" aria-label="Kerangka waktu">
+            <button type="button" data-tf="15m">15m</button>
+            <button type="button" data-tf="1h">1J</button>
+            <button type="button" data-tf="1d">1H</button>
+            <button type="button" data-tf="1w">1Mg</button>
+          </div>
+
+          <select id="pilih-tipe-grafik" class="tv-pilih-tipe" aria-label="Tipe Grafik" title="Pilih gaya candle / garis">
+            <option value="hollow">🕯 Candle Kosong</option>
+            <option value="candle">🕯 Candle Penuh</option>
+            <option value="heikin">🕯 Heikin Ashi</option>
+            <option value="line">📈 Garis</option>
+            <option value="area">🌊 Area</option>
+          </select>
+
+          <button type="button" id="tombol-modal-indikator" class="tv-btn-utama" title="Buka katalog 21 indikator teknikal &amp; Smart Money">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 4 8-10"/><path d="M16 5h4v4"/></svg>
+            <span>Indikator</span>
+            <span id="indikator-aktif-badge" class="tv-badge">0</span>
+          </button>
+
+          <button type="button" id="tombol-mata-semua" class="tv-btn-kecil tv-btn-mata-master" aria-pressed="false" title="Sembunyikan / tampilkan sementara semua indikator agar candle terlihat bersih">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 12s3.8-7 10.5-7 10.5 7 10.5 7-3.8 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+            <span>Sembunyikan</span>
+          </button>
+
+          <div class="tv-preset-cepat" role="group" aria-label="Preset cepat">
+            <button type="button" class="tv-btn-kecil" data-preset-cepat="arthara" title="Aktifkan Struktur Pasar SMC, Wyckoff, QVWAP, Volume Profile &amp; Aliran Slipstream">✨ Smart Money</button>
+            <button type="button" class="tv-btn-kecil" data-preset-cepat="tradingview" title="Aktifkan EMA Ribbon, SMA 200, Bollinger, Volume Profile, RSI &amp; MACD">📊 Swing Pro</button>
+          </div>
+
+          <button type="button" id="tombol-replay" class="tv-btn-kecil" title="Putar ulang candle masa lalu bar demi bar tanpa bocoran masa depan">⏪ Replay</button>
+
+          <div id="bar-replay" class="tv-replay-bar" hidden>
+            <button type="button" id="replay-pilih" class="tv-btn-kecil" title="Klik candle di grafik untuk mulai dari titik itu">📍 Pilih Titik</button>
+            <button type="button" id="replay-main" class="tv-btn-kecil" title="Putar / Jeda">▶ Main</button>
+            <button type="button" id="replay-maju" class="tv-btn-kecil" title="Maju 1 candle">⏭ +1</button>
+            <select id="replay-cepat" class="tv-pilih-tipe" aria-label="Kecepatan Replay">
+              <option value="900">1×</option>
+              <option value="400">2,5×</option>
+              <option value="160">6×</option>
+            </select>
+            <button type="button" id="replay-keluar" class="tv-btn-kecil" title="Keluar mode Replay">✕</button>
+          </div>
+
+          <span class="spasi"></span>
+          <a id="unduh-csv" class="tombol-teks" href="#" download>Unduh CSV</a>
+          <button type="button" id="tombol-layar-penuh" class="tv-btn-kecil" title="Mode layar penuh grafik">⛶</button>
+        </div>
+
+        <div class="tv-ruang-grafik">
+          <div id="alat-gambar" class="tv-alat-kiri" role="toolbar" aria-label="Alat gambar grafik">
+            <button type="button" data-alat="kursor" aria-pressed="true" title="Kursor Normal (Esc)">↖</button>
+            <button type="button" data-alat="trendline" aria-pressed="false" title="Garis Tren (Klik 2 titik)">╱</button>
+            <button type="button" data-alat="hline" aria-pressed="false" title="Garis Level Horizontal (Klik 1 level)">─</button>
+            <button type="button" data-alat="box" aria-pressed="false" title="Kotak Zona Supply/Demand (Klik 2 sudut)">▭</button>
+            <button type="button" data-alat="fib" aria-pressed="false" title="Fibonacci Retracement (Klik awal &amp; akhir ayunan)">≡</button>
+            <button type="button" data-alat="ukur" aria-pressed="false" title="Pengukur Persentase &amp; Jumlah Bar">📏</button>
+            <hr>
+            <button type="button" id="alat-undo" title="Hapus gambar terakhir">↩</button>
+            <button type="button" id="alat-hapus" title="Bersihkan semua gambar simbol ini">🗑</button>
+          </div>
+
+          <div class="grafik-bungkus">
+            <div id="grafik" class="grafik"></div>
+            <div id="legenda" class="legenda tv-legenda" aria-live="off"></div>
+            <div id="hud-mtf" class="tv-hud-mtf" hidden></div>
+            <p id="galat-grafik" class="galat-tengah" hidden></p>
+          </div>
+        </div>
+
+        <div class="tv-kaki-rentang">
+          <div class="tv-rentang-daftar" id="pilih-rentang-cepat" role="group" aria-label="Rentang waktu cepat">
+            <button type="button" data-rentang="7D">7H</button>
+            <button type="button" data-rentang="1M">1B</button>
+            <button type="button" data-rentang="3M">3B</button>
+            <button type="button" data-rentang="6M">6B</button>
+            <button type="button" data-rentang="YTD">YTD</button>
+            <button type="button" data-rentang="1Y">1T</button>
+            <button type="button" data-rentang="5Y">5T</button>
+            <button type="button" data-rentang="ALL">Semua</button>
+          </div>
+          <span id="status-alat-gambar" class="redup kecil"></span>
+          <span class="spasi"></span>
+          <span id="jam-wib" class="tv-jam-wib redup kecil">– UTC+7</span>
+        </div>
+      </section>
+      <div id="modal-indikator" hidden></div>
+
+      <div class="bawah-kepala">
+        <div class="segmen" id="pilih-tab-bawah" role="group" aria-label="Panel informasi">
+          <button type="button" data-tab-bawah="fundamental" aria-pressed="true">Fundamental</button>
+          <button type="button" data-tab-bawah="berita" aria-pressed="false">Berita <span id="berita-badge" class="badge-hitung" hidden>0</span></button>
+          <button type="button" data-tab-bawah="split" aria-pressed="false" title="Tampilkan Fundamental dan Berita berdampingan">Berdampingan</button>
+        </div>
+      </div>
+
+      <div class="bawah" id="panel-bawah" data-mode="fundamental">
+        <section class="kartu" id="panel-fundamental">
+          <h2>Fundamental</h2>
+          <div id="fundamental" class="fundamental"></div>
+        </section>
+        <section class="kartu" id="panel-berita" hidden>
+          <h2>Berita <span id="berita-kueri" class="redup kecil"></span></h2>
+          <div id="berita" class="berita"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div id="makro" class="screener makro-ruang" hidden></div>
+  <div id="screener" class="screener" hidden></div>
+  <div id="investasi" class="screener" hidden></div>
+  <div id="quant" class="screener" hidden></div>
+  <div id="lomba" class="screener" hidden></div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/lightweight-charts.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
